@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Split Bill Calculator</title>
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <main class="app-shell">
+      <aside class="sidebar">
+        <div class="brand">
+          <div class="brand-mark">₹</div>
+          <div>
+            <h1>Split Bill</h1>
+            <p>Trip expenses with memory</p>
+          </div>
+        </div>
+
+        <section class="panel">
+          <div class="panel-heading">
+            <h2>Trips</h2>
+            <button class="icon-button" id="refreshBtn" title="Refresh trips" aria-label="Refresh trips">↻</button>
+          </div>
+          <div class="trip-list" id="tripList"></div>
+        </section>
+
+        <form class="panel form-stack" id="tripForm">
+          <h2>New Trip</h2>
+          <label>
+            Trip name
+            <input name="name" placeholder="Manali trip" required>
+          </label>
+          <label>
+            Currency
+            <select name="currency">
+              <option value="INR">INR</option>
+              <option value="USD">USD</option>
+              <option value="EUR">EUR</option>
+              <option value="GBP">GBP</option>
+            </select>
+          </label>
+          <label>
+            Friends
+            <input name="participants" placeholder="Asha, Rohan, Meera" required>
+          </label>
+          <button class="primary-button" type="submit">Create Trip</button>
+        </form>
+      </aside>
+
+      <section class="workspace">
+        <header class="topbar">
+          <div>
+            <p class="eyebrow">Active trip</p>
+            <h2 id="tripTitle">Loading...</h2>
+          </div>
+          <div class="total-pill">
+            <span>Total spent</span>
+            <strong id="totalSpent">₹0.00</strong>
+          </div>
+        </header>
+
+        <div class="content-grid">
+          <section class="panel expense-panel">
+            <div class="panel-heading">
+              <h2>Add Expense</h2>
+              <span id="participantCount">0 friends</span>
+            </div>
+            <form class="expense-form" id="expenseForm">
+              <label class="wide">
+                What was paid?
+                <input name="description" placeholder="Fuel, lunch, tickets" required>
+              </label>
+              <label>
+                Amount
+                <input name="amount" type="number" min="0.01" step="0.01" placeholder="1200" required>
+              </label>
+              <label>
+                Paid by
+                <select name="paid_by" id="paidBySelect"></select>
+              </label>
+              <fieldset class="split-box">
+                <legend>Split between</legend>
+                <div class="split-options" id="splitOptions"></div>
+              </fieldset>
+              <button class="primary-button wide" type="submit">Add Expense</button>
+            </form>
+          </section>
+
+          <section class="panel">
+            <div class="panel-heading">
+              <h2>Settle Up</h2>
+              <span id="settlementCount">0 payments</span>
+            </div>
+            <div class="settlement-list" id="settlementList"></div>
+          </section>
+
+          <section class="panel">
+            <div class="panel-heading">
+              <h2>People</h2>
+              <form class="inline-form" id="participantForm">
+                <input name="name" placeholder="Add friend">
+                <button class="icon-button" title="Add friend" aria-label="Add friend">+</button>
+              </form>
+            </div>
+            <div class="balance-list" id="balanceList"></div>
+          </section>
+
+          <section class="panel history-panel">
+            <div class="panel-heading">
+              <h2>Expense Memory</h2>
+              <span id="expenseCount">0 items</span>
+            </div>
+            <div class="expense-list" id="expenseList"></div>
+          </section>
+        </div>
+      </section>
+    </main>
+
+    <template id="emptyTemplate">
+      <div class="empty-state">
+        <strong>All clear</strong>
+        <p>No money needs to move right now.</p>
+      </div>
+    </template>
+
+    <script src="/app.js"></script>
+  </body>
+</html>

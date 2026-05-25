@@ -1,0 +1,68 @@
+{
+  "active_trip_id": "354f05f3-f193-4d5d-8d02-f441767d16fa",
+  "trips": [
+    {
+      "id": "354f05f3-f193-4d5d-8d02-f441767d16fa",
+      "name": "trichy",
+      "currency": "INR",
+      "participants": [
+        "liam",
+        "joseph",
+        "vijay",
+        "anitha"
+      ],
+      "expenses": [],
+      "created_at": 1779609434448
+    },
+    {
+      "id": "d106d3e6-29cf-477b-82bd-fb54fc0e1a22",
+      "name": "chennai trip",
+      "currency": "INR",
+      "participants": [
+        "madhav",
+        "john",
+        "liam"
+      ],
+      "expenses": [],
+      "created_at": 1779609112125
+    },
+    {
+      "id": "696950bc-87af-471c-ae88-0fb0a6d5229d",
+      "name": "Goa Weekend",
+      "currency": "INR",
+      "participants": [
+        "Asha",
+        "Rohan",
+        "Meera",
+        "johnny"
+      ],
+      "expenses": [
+        {
+          "id": "93c0c325-47ee-45d6-bd4f-6ebce8f642aa",
+          "description": "Cab from station",
+          "amount": 900,
+          "paid_by": "Asha",
+          "split_between": [
+            "Asha",
+            "Rohan",
+            "Meera"
+          ],
+          "created_at": 1779608878052
+        },
+        {
+          "id": "f385531b-a61d-4cbb-9112-75f9ecbcc23d",
+          "description": "Dinner",
+          "amount": 1800,
+          "paid_by": "Rohan",
+          "split_between": [
+            "Asha",
+            "Rohan",
+            "Meera"
+          ],
+          "created_at": 1779608879052
+        }
+      ],
+      "created_at": 1779608877052
+    }
+  ]
+}

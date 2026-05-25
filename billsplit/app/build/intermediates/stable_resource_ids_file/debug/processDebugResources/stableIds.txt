@@ -1,0 +1,2 @@
+com.example.billsplit:style/AppTheme = 0x7f020000
+com.example.billsplit:string/app_name = 0x7f010000
